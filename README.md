@@ -29,13 +29,21 @@ No frontend, a aplicação é dividida em páginas (`Alunos.tsx`, `Enderecos.tsx
 ## 🛠️ Como Executar o Projeto Localmente
 
 ### Pré-requisitos
-- Python 3.x
-- Node.js e npm
-- Servidor MySQL rodando localmente (porta 3306)
-- Servidor PostgreSQL rodando localmente (porta 5432)
+- [Git](https://git-scm.com/)
+- [Python 3.x](https://www.python.org/)
+- [Node.js e npm](https://nodejs.org/)
+- Servidor MySQL rodando localmente (porta padrão 3306)
+- Servidor PostgreSQL rodando localmente (porta padrão 5432)
 
-### 1. Configurando o Banco de Dados
-Certifique-se de ter os dois bancos criados localmente:
+### 1. Clonando o Repositório
+Em seu terminal, clone o projeto para a máquina local e acesse a pasta raiz:
+```bash
+git clone https://github.com/JM-0608/projetos_ap2.git
+cd projetos_ap2
+```
+
+### 2. Configurando os Bancos de Dados
+Certifique-se de ter os dois bancos criados em seus respectivos SGBDs locais:
 ```sql
 -- No MySQL
 CREATE DATABASE db_escola;
@@ -83,7 +91,7 @@ cd frontend
 npm install
 
 # Inicie o servidor de desenvolvimento
-npm start
+npm run dev
 ```
 A aplicação estará disponível em `http://localhost:3000/`.
 
